@@ -8,7 +8,6 @@
   <source media="(prefers-color-scheme: light)" srcset="./banner-light.png">
   <img src="./banner-dark.png" width="100%" alt="Sanjayganesh GitHub Banner">
 </picture>
-
 <br>
 
 <h1>👋 Hey there, I'm SANJAYGANESH!</h1>
@@ -22,10 +21,6 @@
 
 <br><br>
 
-
-
-<br><br>
-
 **💻 Code | 🚀 Build | 🤖 Innovate | 🌱 Learn**
 
 </div>
@@ -35,7 +30,6 @@
 <!-- ABOUT ME -->
 
 <h2 align="center">👨‍💻 About Me</h2>
-
 <table>
 <tr>
 <td width="65%" valign="middle">
@@ -99,7 +93,7 @@ I'm an aspiring Software Developer with a passion for building practical applica
 
 ### Frontend & Automation
 
-<img src="https://skillicons.dev/icons?i=react,n8n,html,css" alt="Frontend and Automation">
+<img src="https://skillicons.dev/icons?i=react,html,css,n8n" alt="Frontend and Automation">
 
 <br><br>
 
