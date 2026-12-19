@@ -1,7 +1,4 @@
-<!-- =====================================================
-     SANJAYGANESH A - GITHUB PROFILE README
-     Repository: sanjayganesharumugam/sanjayganesharumugam
-     ===================================================== -->
+
 
 <div align="center">
 
@@ -195,72 +192,9 @@ A gesture-based computer control project that received First Prize at a universi
 
 </div>
 
----
 
-<!-- CONTRIBUTION SNAKE -->
 
-<h2 align="center">🐍 My Contribution Snake</h2>
 
-<div align="center">
-
-Watch my GitHub contributions come to life!
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sanjayganesharumugam/sanjayganesharumugam/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sanjayganesharumugam/sanjayganesharumugam/output/github-contribution-grid-snake.svg">
-  <img src="https://raw.githubusercontent.com/sanjayganesharumugam/sanjayganesharumugam/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution Snake">
-</picture>
-
-</div>
-
-<!--
-SNAKE GITHUB ACTION SETUP
-
-Create this separate file:
-.github/workflows/snake.yml
-
-Paste the following workflow:
-
-name: Generate Contribution Snake
-
-on:
-  schedule:
-    - cron: "0 0 * * *"
-  workflow_dispatch:
-
-permissions:
-  contents: write
-
-jobs:
-  generate:
-    runs-on: ubuntu-latest
-
-    steps:
-      - name: Generate Snake
-        uses: Platane/snk@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
-
-      - name: Deploy Snake
-        uses: crazy-max/ghaction-github-pages@v3.1.0
-        with:
-          target_branch: output
-          build_dir: dist
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-
-After creating the workflow:
-1. Open repository Settings.
-2. Go to Actions > General.
-3. Enable Read and write permissions.
-4. Run the workflow manually.
-5. Check that the output branch is created.
--->
-
----
 
 <!-- CONNECT -->
 
@@ -282,16 +216,7 @@ I'm always interested in connecting with developers, learning new technologies a
 
 <br><br>
 
-**Portfolio:** [COMING SOON – ADD YOUR PORTFOLIO URL]
-
-**X:** [ADD YOUR PROFILE URL]
-
-**Instagram:** [ADD YOUR PROFILE URL]
-
-**YouTube:** [ADD YOUR CHANNEL URL]
-
-**TikTok:** [ADD YOUR PROFILE URL]
-
+**Portfolio:** [https://sanjayganesh-portfolio.vercel.app/]
 <br>
 
 ### 💬 Let's connect, collaborate and build something amazing!
