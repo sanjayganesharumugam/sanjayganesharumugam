@@ -90,13 +90,13 @@ I'm an aspiring Software Developer with a passion for building practical applica
 
 ### Programming Languages
 
-<img src="https://skillicons.dev/icons?i=java,js,html,css" alt="Programming Languages">
+<img src="https://skillicons.dev/icons?i=java,js" alt="Programming Languages">
 
 <br><br>
 
 ### Backend Development
 
-<img src="https://skillicons.dev/icons?i=spring,hibernate,maven" alt="Backend Technologies">
+<img src="https://skillicons.dev/icons?i=spring" alt="Backend Technologies">
 
 <br><br>
 
@@ -108,7 +108,7 @@ I'm an aspiring Software Developer with a passion for building practical applica
 
 ### Frontend & Automation
 
-<img src="https://skillicons.dev/icons?i=react,n8n" alt="Frontend and Automation">
+<img src="https://skillicons.dev/icons?i=react,n8n,html,css" alt="Frontend and Automation">
 
 <br><br>
 
@@ -120,51 +120,7 @@ Generative AI • AI Agents • LLMs • Prompt Engineering • Workflow Automat
 
 ---
 
-<!-- FEATURED PROJECTS -->
 
-<h2 align="center">🚀 Featured Projects</h2>
-
-<div align="center">
-
-### 🍽️ Restaurant Elegance
-
-<a href="https://github.com/sanjayganesharumugam/Restaurant-Elegance">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=sanjayganesharumugam&repo=Restaurant-Elegance&theme=transparent&title_color=38BDF8&text_color=F8FAFC&icon_color=2563EB&border_color=2563EB&bg_color=151F32" alt="Restaurant Elegance Repository">
-</a>
-
-A full-stack restaurant application featuring menu management, shopping cart, order processing and payment integration.
-
-**Technologies:** Java • Spring Boot • Oracle SQL • REST APIs • JWT
-
-<br>
-
-### 🤖 CareerPilot – AI Resume Analyzer
-
-<a href="https://github.com/sanjayganesharumugam/CareerPilot">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=sanjayganesharumugam&repo=CareerPilot&theme=transparent&title_color=38BDF8&text_color=F8FAFC&icon_color=2563EB&border_color=2563EB&bg_color=151F32" alt="CareerPilot Repository">
-</a>
-
-An AI-powered career assistance platform designed to analyze resumes, understand job descriptions and support interview preparation.
-
-**Technologies:** React • n8n • Gemini AI • JavaScript
-
-<br>
-
-### 🚗 IoT Smart Vehicle Accident Detection & Alert
-
-An IoT-based project designed to detect vehicle accidents and send alerts using connected hardware modules.
-
-**Technologies:** ESP32 • Accelerometer • GPS • GSM • UART
-
-<br>
-
-### 🖐️ Gesture-Controlled PC
-
-A gesture-based computer control project that received First Prize at a university project exhibition.
-
-**Technologies:** [ADD YOUR PROJECT TECHNOLOGIES]
-
-</div>
 
 ---
 
@@ -186,9 +142,6 @@ A gesture-based computer control project that received First Prize at a universi
 
 <br><br>
 
-<!-- ACTIVITY GRAPH -->
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=sanjayganesharumugam&bg_color=0B1120&color=F8FAFC&line=2563EB&point=38BDF8&area=true&hide_border=true&custom_title=My%20GitHub%20Contribution%20Activity" alt="GitHub Activity Graph">
 
 </div>
 
