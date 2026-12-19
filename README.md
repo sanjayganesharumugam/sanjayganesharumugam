@@ -93,7 +93,7 @@ I'm an aspiring Software Developer with a passion for building practical applica
 
 ### Frontend & Automation
 
-<img src="https://skillicons.dev/icons?i=react,html,css,n8n" alt="Frontend and Automation">
+<img src="https://skillicons.dev/icons?i=react,html,css" alt="Frontend and Automation">
 
 <br><br>
 
