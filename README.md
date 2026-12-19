@@ -1,201 +1,313 @@
-# 👋 Hey there, I'm SANJAYGANESH!
+<!-- =====================================================
+     SANJAYGANESH A - GITHUB PROFILE README
+     Repository: sanjayganesharumugam/sanjayganesharumugam
+     ===================================================== -->
 
-\<div align="center">
+<div align="center">
 
-\<!-- RESPONSIVE PROFILE BANNER -->
+<!-- RESPONSIVE PROFILE BANNER -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./banner-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="./banner-light.png">
+  <img src="./banner-dark.png" width="100%" alt="Sanjayganesh GitHub Banner">
+</picture>
 
-\<picture>   \<source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.png">   \<source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.png">   \<img src="./assets/banner-dark.png" width="100%" alt="Sanjayganesh GitHub Banner"> \</picture>
+<br>
 
-\<br>
+<h1>👋 Hey there, I'm SANJAYGANESH!</h1>
 
-\<a href="[https://git.io/typing-svg](https://git.io/typing-svg)">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=EF93C4&center=true&vCenter=true&width=650&lines=Java+Full+Stack+Developer;Spring+Boot+%7C+REST+APIs+%7C+Oracle+SQL;AI+%26+Automation+Enthusiast;Building+Ideas+Into+Reality+%F0%9F%9A%80](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=22\&pause=1000\&color=EF93C4\&center=true\&vCenter=true\&width=650\&lines=Java+Full+Stack+Developer;Spring+Boot+%7C+REST+APIs+%7C+Oracle+SQL;AI+%26+Automation+Enthusiast;Building+Ideas+Into+Reality+%F0%9F%9A%80)" alt="Typing SVG"> \</a>
+<h3>Java Full Stack Developer | AI & Automation Enthusiast</h3>
 
-\<br>\<br>
+<!-- ANIMATED TYPING -->
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Java+Full+Stack+Developer;Spring+Boot+%7C+REST+APIs+%7C+Oracle+SQL;Building+AI-Powered+Applications;Exploring+AI+Agents+%26+Automation;Turning+Ideas+Into+Reality+%F0%9F%9A%80" alt="Typing SVG">
+</a>
 
-\<img src="[https://komarev.com/ghpvc/?username=sanjayganesharumugam&label=PROFILE+VIEWS&color=EF93C4&style=for-the-badge](https://komarev.com/ghpvc/?username=sanjayganesharumugam\&label=PROFILE+VIEWS\&color=EF93C4\&style=for-the-badge)" alt="Profile Views">
-\<a href="[https://github.com/sanjayganesharumugam?tab=followers](https://github.com/sanjayganesharumugam?tab=followers)">
-&#x20; \<img src="[https://img.shields.io/github/followers/sanjayganesharumugam?label=FOLLOWERS&style=for-the-badge&color=F8BBD0&labelColor=181717](https://img.shields.io/github/followers/sanjayganesharumugam?label=FOLLOWERS\&style=for-the-badge\&color=F8BBD0\&labelColor=181717)" alt="Followers">
-\</a>
-\<a href="[https://github.com/sanjayganesharumugam?tab=repositories](https://github.com/sanjayganesharumugam?tab=repositories)">
-&#x20; \<img src="[https://img.shields.io/github/stars/sanjayganesharumugam?label=TOTAL%20STARS&style=for-the-badge&color=FF69B4&labelColor=181717](https://img.shields.io/github/stars/sanjayganesharumugam?label=TOTAL%20STARS\&style=for-the-badge\&color=FF69B4\&labelColor=181717)" alt="Stars">
-\</a>
+<br><br>
 
-\<br>\<br>
+<!-- PROFILE BADGES -->
+<img src="https://komarev.com/ghpvc/?username=sanjayganesharumugam&label=PROFILE+VIEWS&color=2563EB&style=for-the-badge" alt="Profile Views">
 
-**💻 Code • 🚀 Build • 🤖 Innovate • 🌱 Learn**
+<a href="https://github.com/sanjayganesharumugam?tab=followers">
+  <img src="https://img.shields.io/github/followers/sanjayganesharumugam?label=FOLLOWERS&style=for-the-badge&color=38BDF8&labelColor=0B1120" alt="Followers">
+</a>
 
-\</div>
+<a href="https://github.com/sanjayganesharumugam/Restaurant-Elegance">
+  <img src="https://img.shields.io/github/stars/sanjayganesharumugam/Restaurant-Elegance?label=RESTAURANT+STARS&style=for-the-badge&color=2563EB&labelColor=0B1120" alt="Restaurant Elegance Stars">
+</a>
+
+<br><br>
+
+**💻 Code | 🚀 Build | 🤖 Innovate | 🌱 Learn**
+
+</div>
 
 ---
 
-\<h2 align="center">✨ About Me\</h2>
+<!-- ABOUT ME -->
 
-\<table>
-\<tr>
-\<td width="65%" valign="middle">
+<h2 align="center">👨‍💻 About Me</h2>
 
-### Hey! Nice to see you here! 👋
+<table>
+<tr>
+<td width="65%" valign="middle">
 
-I'm **SANJAYGANESH**, an aspiring Software Developer passionate about building practical applications and exploring emerging technologies.
+### Hello! I'm Sanjayganesh 👋
 
-- 🎓 B.E. Electronics and Communication Engineering | 2026.
+I'm an aspiring Software Developer with a passion for building practical applications, solving problems and exploring emerging technologies.
+
+- 🎓 B.E. Electronics and Communication Engineering.
 - 💻 Interested in Java Full Stack Development.
-- ☕ Working with Java, Spring Boot, Hibernate and REST APIs.
-- 🗄️ Working with Oracle SQL and database development.
-- 🤖 Building AI-powered applications and workflow automations.
-- 🛠️ Interested in developing solutions to real-world problems.
-- 🌱 Continuously learning and exploring new technologies.
-- 🎯 Goal: Become a skilled Software Engineer and build impactful products.
+- ☕ Working with Java, Spring Boot and Hibernate.
+- 🗄️ Experienced with Oracle SQL and REST APIs.
+- 🤖 Exploring Generative AI, AI Agents and workflow automation.
+- 🚀 Developed full-stack and AI-powered applications.
+- 🏆 First Prize winner for Gesture-Controlled PC at a university expo.
+- 🌱 Always learning and improving my development skills.
 
-**My philosophy:** Learn continuously, build consistently and improve every day!
+**My goal:** To grow as a Software Engineer and build meaningful technology solutions.
 
-\</td>
-\<td width="35%" align="center" valign="middle">
+</td>
 
-\<img src="./assets/profile.png" width="100%" alt="Sanjayganesh Profile Photo">
+<td width="35%" align="center" valign="middle">
 
-\</td>
-\</tr>
-\</table>
+<img src="./SANJAYGANESH_A_ECE_PHOTO.jpg" width="230" alt="Sanjayganesh Profile Photo">
+
+<br>
+
+**Sanjayganesh A**
+
+*Software Developer Enthusiast*
+
+</td>
+</tr>
+</table>
 
 ---
 
-\<h2 align="center">🛠️ Tech Stack & Tools\</h2>
+<!-- TECH STACK -->
 
-\<div align="center">
+<h2 align="center">🛠️ Tech Stack & Tools</h2>
+
+<div align="center">
 
 ### Programming Languages
 
-\<img src="[https://skillicons.dev/icons?i=java,js,html,css](https://skillicons.dev/icons?i=java,js,html,css)" alt="Programming Languages">
+<img src="https://skillicons.dev/icons?i=java,js,html,css" alt="Programming Languages">
+
+<br><br>
 
 ### Backend Development
 
-\<img src="[https://skillicons.dev/icons?i=spring,hibernate,maven](https://skillicons.dev/icons?i=spring,hibernate,maven)" alt="Backend Technologies">
+<img src="https://skillicons.dev/icons?i=spring,hibernate,maven" alt="Backend Technologies">
+
+<br><br>
 
 ### Database & Development Tools
 
-\<img src="[https://skillicons.dev/icons?i=oracle,git,github,postman,vscode](https://skillicons.dev/icons?i=oracle,git,github,postman,vscode)" alt="Development Tools">
+<img src="https://skillicons.dev/icons?i=oracle,git,github,postman,vscode" alt="Development Tools">
 
-### AI & Automation
+<br><br>
 
-\<img src="[https://skillicons.dev/icons?i=ai](https://skillicons.dev/icons?i=ai)" alt="AI Tools">
+### Frontend & Automation
 
-**Also Working With:** React • n8n • Gemini AI • Generative AI • AI Agents • Prompt Engineering
+<img src="https://skillicons.dev/icons?i=react,n8n" alt="Frontend and Automation">
 
-\</div>
+<br><br>
+
+**Currently Exploring**
+
+Generative AI • AI Agents • LLMs • Prompt Engineering • Workflow Automation
+
+</div>
 
 ---
 
-\<h2 align="center">🚀 Featured Projects\</h2>
+<!-- FEATURED PROJECTS -->
 
-\<div align="center">
+<h2 align="center">🚀 Featured Projects</h2>
 
-\<a href="[https://github.com/sanjayganesharumugam/Restaurant-Elegance](https://github.com/sanjayganesharumugam/Restaurant-Elegance)">   \<img src="[https://github-readme-stats.vercel.app/api/pin/?username=sanjayganesharumugam&repo=Restaurant-Elegance&theme=radical&border_color=EF93C4](https://github-readme-stats.vercel.app/api/pin/?username=sanjayganesharumugam\&repo=Restaurant-Elegance\&theme=radical\&border_color=EF93C4)" alt="Restaurant Elegance"> \</a>
-
-\<a href="[https://github.com/sanjayganesharumugam/CareerPilot](https://github.com/sanjayganesharumugam/CareerPilot)">   \<img src="[https://github-readme-stats.vercel.app/api/pin/?username=sanjayganesharumugam&repo=CareerPilot&theme=radical&border_color=EF93C4](https://github-readme-stats.vercel.app/api/pin/?username=sanjayganesharumugam\&repo=CareerPilot\&theme=radical\&border_color=EF93C4)" alt="CareerPilot"> \</a>
-
-\</div>
+<div align="center">
 
 ### 🍽️ Restaurant Elegance
 
-A full-stack restaurant application featuring menu management, cart functionality, order processing and payment integration.
+<a href="https://github.com/sanjayganesharumugam/Restaurant-Elegance">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=sanjayganesharumugam&repo=Restaurant-Elegance&theme=transparent&title_color=38BDF8&text_color=F8FAFC&icon_color=2563EB&border_color=2563EB&bg_color=151F32" alt="Restaurant Elegance Repository">
+</a>
 
-**Technologies:** Java • Spring Boot • Spring Data JPA • Hibernate • Oracle SQL • JWT • REST APIs
+A full-stack restaurant application featuring menu management, shopping cart, order processing and payment integration.
 
-[View Repository](https://github.com/sanjayganesharumugam/Restaurant-Elegance)
+**Technologies:** Java • Spring Boot • Oracle SQL • REST APIs • JWT
+
+<br>
 
 ### 🤖 CareerPilot – AI Resume Analyzer
 
-An AI-powered career assistance platform designed to analyze resumes, understand job descriptions and support interview preparation through automated workflows.
+<a href="https://github.com/sanjayganesharumugam/CareerPilot">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=sanjayganesharumugam&repo=CareerPilot&theme=transparent&title_color=38BDF8&text_color=F8FAFC&icon_color=2563EB&border_color=2563EB&bg_color=151F32" alt="CareerPilot Repository">
+</a>
 
-**Technologies:** React • n8n • Gemini AI • JavaScript • REST APIs
+An AI-powered career assistance platform designed to analyze resumes, understand job descriptions and support interview preparation.
 
-[View Repository](https://github.com/sanjayganesharumugam/CareerPilot)
+**Technologies:** React • n8n • Gemini AI • JavaScript
 
-### 🚗 IoT Smart Vehicle Accident Detection & Alert System
+<br>
 
-An IoT-based project designed to detect vehicle accidents and generate alerts using connected sensors and communication modules.
+### 🚗 IoT Smart Vehicle Accident Detection & Alert
+
+An IoT-based project designed to detect vehicle accidents and send alerts using connected hardware modules.
 
 **Technologies:** ESP32 • Accelerometer • GPS • GSM • UART
 
+<br>
+
 ### 🖐️ Gesture-Controlled PC
 
-A gesture-based computer control project that received First Prize at a SASTRA University exhibition.
+A gesture-based computer control project that received First Prize at a university project exhibition.
 
-**Technologies:** [ADD ACTUAL PROJECT TECHNOLOGIES]
+**Technologies:** [ADD YOUR PROJECT TECHNOLOGIES]
 
----
-
-\<h2 align="center">📊 GitHub Statistics\</h2>
-
-\<div align="center">
-
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=sanjayganesharumugam&show_icons=true&theme=radical&hide_border=true&title_color=EF93C4&icon_color=FF69B4&text_color=F8BBD0&bg_color=0D1117](https://github-readme-stats.vercel.app/api?username=sanjayganesharumugam\&show_icons=true\&theme=radical\&hide_border=true\&title_color=EF93C4\&icon_color=FF69B4\&text_color=F8BBD0\&bg_color=0D1117)" alt="GitHub Stats">
-
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=sanjayganesharumugam&layout=compact&theme=radical&hide_border=true&title_color=EF93C4&text_color=F8BBD0&bg_color=0D1117](https://github-readme-stats.vercel.app/api/top-langs/?username=sanjayganesharumugam\&layout=compact\&theme=radical\&hide_border=true\&title_color=EF93C4\&text_color=F8BBD0\&bg_color=0D1117)" alt="Top Languages">
-
-\<br>\<br>
-
-\<img width="80%" src="[https://streak-stats.demolab.com?user=sanjayganesharumugam&theme=radical&hide_border=true&ring=EF93C4&fire=FF69B4&currStreakLabel=F8BBD0&sideLabels=EF93C4&dates=F8BBD0&background=0D1117](https://streak-stats.demolab.com?user=sanjayganesharumugam\&theme=radical\&hide_border=true\&ring=EF93C4\&fire=FF69B4\&currStreakLabel=F8BBD0\&sideLabels=EF93C4\&dates=F8BBD0\&background=0D1117)" alt="GitHub Streak">
-
-\<br>\<br>
-
-\<img width="100%" src="[https://github-readme-activity-graph.vercel.app/graph?username=sanjayganesharumugam&bg_color=0D1117&color=F8BBD0&line=EF93C4&point=FF69B4&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=sanjayganesharumugam\&bg_color=0D1117\&color=F8BBD0\&line=EF93C4\&point=FF69B4\&area=true\&hide_border=true)" alt="GitHub Activity Graph">
-
-\</div>
+</div>
 
 ---
 
-\<h2 align="center">🐍 Contribution Snake\</h2>
+<!-- GITHUB STATISTICS -->
 
-\<div align="center">
+<h2 align="center">📊 GitHub Statistics</h2>
 
-**Watch my GitHub contributions come to life!**
+<div align="center">
 
-\<picture>   \<source media="(prefers-color-scheme: dark)" srcset="[https://raw.githubusercontent.com/sanjayganesharumugam/sanjayganesharumugam/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/sanjayganesharumugam/sanjayganesharumugam/output/github-contribution-grid-snake-dark.svg)">   \<source media="(prefers-color-scheme: light)" srcset="[https://raw.githubusercontent.com/sanjayganesharumugam/sanjayganesharumugam/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/sanjayganesharumugam/sanjayganesharumugam/output/github-contribution-grid-snake.svg)">   \<img alt="GitHub Contribution Snake" src="[https://raw.githubusercontent.com/sanjayganesharumugam/sanjayganesharumugam/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/sanjayganesharumugam/sanjayganesharumugam/output/github-contribution-grid-snake.svg)" width="100%"> \</picture>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=sanjayganesharumugam&show_icons=true&hide_border=true&bg_color=0B1120&title_color=38BDF8&text_color=F8FAFC&icon_color=2563EB" alt="GitHub Statistics">
 
-\</div>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sanjayganesharumugam&layout=compact&hide_border=true&bg_color=0B1120&title_color=38BDF8&text_color=F8FAFC" alt="Top Languages">
 
----
+<br><br>
 
-\<h2 align="center">🌐 Let's Connect!\</h2>
+<!-- GITHUB STREAK -->
 
-\<div align="center">
+<img width="80%" src="https://streak-stats.demolab.com?user=sanjayganesharumugam&theme=transparent&hide_border=true&background=0B1120&ring=2563EB&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=F8FAFC&dates=94A3B8&currStreakNum=F8FAFC&sideNums=F8FAFC" alt="GitHub Contribution Streak">
 
-I'm always open to connecting with developers, collaborating on projects and exploring new opportunities.
+<br><br>
 
-\<br>
+<!-- ACTIVITY GRAPH -->
 
-\<a href="[https://linkedin.com/in/sanjayganesharumugam](https://linkedin.com/in/sanjayganesharumugam)">   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-EF93C4?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-EF93C4?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"> \</a>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=sanjayganesharumugam&bg_color=0B1120&color=F8FAFC&line=2563EB&point=38BDF8&area=true&hide_border=true&custom_title=My%20GitHub%20Contribution%20Activity" alt="GitHub Activity Graph">
 
-\<a href="mailto\:sanjayganesharumugam\@gmail.com">   \<img src="[https://img.shields.io/badge/Email-Contact-FF69B4?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-FF69B4?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"> \</a>
-
-\<br>\<br>
-
-\<a href="[YOUR_PORTFOLIO_URL]">
-&#x20; \<img src="[https://img.shields.io/badge/Portfolio-Visit%20Website-F8BBD0?style=for-the-badge&logo=googlechrome&logoColor=black](https://img.shields.io/badge/Portfolio-Visit%20Website-F8BBD0?style=for-the-badge\&logo=googlechrome\&logoColor=black)" alt="Portfolio">
-\</a>
-
-\<br>\<br>
-
-**💬 Have an idea? Let's build something amazing together!**
-
-\</div>
+</div>
 
 ---
 
-\<h2 align="center">✨ Thank You for Visiting!\</h2>
+<!-- CONTRIBUTION SNAKE -->
 
-\<div align="center">
+<h2 align="center">🐍 My Contribution Snake</h2>
 
-*Keep Learning • Keep Building • Keep Growing*
+<div align="center">
 
-\<img src="[https://img.shields.io/badge/Made%20with-❤️%20and%20Code-FF69B4?style=flat-square](https://img.shields.io/badge/Made%20with-❤️%20and%20Code-FF69B4?style=flat-square)" alt="Made with Love">
+Watch my GitHub contributions come to life!
 
-\</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sanjayganesharumugam/sanjayganesharumugam/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sanjayganesharumugam/sanjayganesharumugam/output/github-contribution-grid-snake.svg">
+  <img src="https://raw.githubusercontent.com/sanjayganesharumugam/sanjayganesharumugam/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution Snake">
+</picture>
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0\:EF93C4,50\:F8BBD0,100\:FF69B4&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0\:EF93C4,50\:F8BBD0,100\:FF69B4\&height=120\&section=footer)" width="100%" alt="Pink Waving Footer">
+</div>
+
+<!--
+SNAKE GITHUB ACTION SETUP
+
+Create this separate file:
+.github/workflows/snake.yml
+
+Paste the following workflow:
+
+name: Generate Contribution Snake
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Generate Snake
+        uses: Platane/snk@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-contribution-grid-snake.svg
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+
+      - name: Deploy Snake
+        uses: crazy-max/ghaction-github-pages@v3.1.0
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+After creating the workflow:
+1. Open repository Settings.
+2. Go to Actions > General.
+3. Enable Read and write permissions.
+4. Run the workflow manually.
+5. Check that the output branch is created.
+-->
 
 ---
 
-\<!-- CONTRIBUTION SNAKE GITHUB ACTION SETUP  Create this file: .github/workflows/snake.yml  Paste the following workflow:  name: Generate Contribution Snake  on:   schedule:     - cron: "0 0 \* \* \*"   workflow_dispatch:  permissions:   contents: write  jobs:   generate:     runs-on: ubuntu-latest      steps:       - name: Generate Snake         uses: Platane/snk\@v3         with:           github_user_name: ${{ github.repository_owner }}           outputs: |             dist/github-contribution-grid-snake.svg             dist/github-contribution-grid-snake-dark.svg?palette=github-dark        - name: Deploy Snake         uses: crazy-max/ghaction-github-pages\@v3.1.0         with:           target_branch: output           build_dir: dist         env:           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}  After creating the file:  1. Open Repository Settings. 2. Navigate to Actions > General. 3. Enable Read and write permissions. 4. Save changes. 5. Go to Actions. 6. Run Generate Contribution Snake manually. 7. Check whether the output branch is generated.  -->
+<!-- CONNECT -->
+
+<h2 align="center">🌐 Let's Connect!</h2>
+
+<div align="center">
+
+I'm always interested in connecting with developers, learning new technologies and exploring exciting opportunities.
+
+<br><br>
+
+<a href="https://linkedin.com/in/sanjayganesharumugam">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-2563EB?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+</a>
+
+<a href="mailto:sanjayganesharumugam@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-Contact-38BDF8?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+</a>
+
+<br><br>
+
+**Portfolio:** [COMING SOON – ADD YOUR PORTFOLIO URL]
+
+**X:** [ADD YOUR PROFILE URL]
+
+**Instagram:** [ADD YOUR PROFILE URL]
+
+**YouTube:** [ADD YOUR CHANNEL URL]
+
+**TikTok:** [ADD YOUR PROFILE URL]
+
+<br>
+
+### 💬 Let's connect, collaborate and build something amazing!
+
+</div>
+
+---
+
+<!-- FOOTER -->
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,50:2563EB,100:38BDF8&height=150&section=footer&text=Thanks%20for%20Visiting!&fontSize=25&fontColor=F8FAFC&fontAlignY=65" width="100%" alt="Waving Footer">
+
+**✨ Keep Learning • Keep Building • Keep Growing ✨**
+
+<sub>Designed with 💙 by Sanjayganesh A</sub>
+
+</div>
