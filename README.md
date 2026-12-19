@@ -22,16 +22,7 @@
 
 <br><br>
 
-<!-- PROFILE BADGES -->
 
-
-<a href="https://github.com/sanjayganesharumugam?tab=followers">
-  <img src="https://img.shields.io/github/followers/sanjayganesharumugam?label=FOLLOWERS&style=for-the-badge&color=38BDF8&labelColor=0B1120" alt="Followers">
-</a>
-
-<a href="https://github.com/sanjayganesharumugam/Restaurant-Elegance">
-  <img src="https://img.shields.io/github/stars/sanjayganesharumugam/Restaurant-Elegance?label=RESTAURANT+STARS&style=for-the-badge&color=2563EB&labelColor=0B1120" alt="Restaurant Elegance Stars">
-</a>
 
 <br><br>
 
