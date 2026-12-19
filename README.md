@@ -23,7 +23,7 @@
 <br><br>
 
 <!-- PROFILE BADGES -->
-<img src="https://komarev.com/ghpvc/?username=sanjayganesharumugam&label=PROFILE+VIEWS&color=2563EB&style=for-the-badge" alt="Profile Views">
+
 
 <a href="https://github.com/sanjayganesharumugam?tab=followers">
   <img src="https://img.shields.io/github/followers/sanjayganesharumugam?label=FOLLOWERS&style=for-the-badge&color=38BDF8&labelColor=0B1120" alt="Followers">
